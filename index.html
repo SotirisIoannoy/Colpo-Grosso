@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colpo Grosso Pizza Bar | Street Pizza Vibes</title>
+    <meta name="description" content="Colpo Grosso Pizza Bar – Authentic Italian street pizza vibes. Order on efood & Wolt or visit us.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; frame-src 'self' https://*.google.com;">
+    <meta name="referrer" content="no-referrer">
+
+    <!-- Preconnect & Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ======== LOADER ======== -->
+    <div id="loader" class="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- ======== HEADER ======== -->
+    <header id="header" class="header">
+        <div class="container header-container">
+            <a href="#hero" class="logo">
+                <img src="assets/logo/logo.png" alt="Colpo Grosso Logo" class="logo-img" width="120" height="50">
+            </a>
+            <nav id="nav" class="nav">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">The Story</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                    <li><a href="#location" class="nav-link">Find Us</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="tel:+302101234567" class="btn btn-call" id="callBtn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <span>Call Now</span>
+                </a>
+                <button class="mobile-menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ======== HERO ======== -->
+    <section id="hero" class="hero">
+        <div class="hero-bg" role="img" aria-label="Pizza oven background"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title anim-fade-up">
+                <span class="line">Authentic Italian Soul,</span>
+                <span class="line accent">Modern Edge.</span>
+            </h1>
+            <p class="hero-subtitle anim-fade-up anim-d1">Experience a reimagined pizza bar where tradition meets contemporary culinary art.</p>
+            <div class="hero-cta anim-fade-up anim-d2">
+                <a href="tel:+302101234567" class="btn btn-primary btn-lg">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    Book Your Table
+                </a>
+                <a href="#about" class="btn btn-outline btn-lg">Discover More</a>
+            </div>
+            <!-- Delivery Buttons -->
+            <div class="delivery-badges anim-fade-up anim-d3">
+                <span class="delivery-label">Order Delivery:</span>
+                <a href="https://www.efood.gr" target="_blank" rel="noopener noreferrer" class="delivery-btn efood-btn" aria-label="Order on efood">
+                    <img src="assets/logo/efood-logo.png" alt="efood Logo">
+                </a>
+                <a href="https://www.wolt.com" target="_blank" rel="noopener noreferrer" class="delivery-btn wolt-btn" aria-label="Order on Wolt">
+                    <img src="assets/logo/wolt-logo.jpg" alt="Wolt Logo">
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true"><div class="mouse"></div></div>
+    </section>
+
+    <!-- ======== ABOUT ======== -->
+    <section id="about" class="about section">
+        <div class="container about-grid">
+            <div class="about-img-wrap anim-slide-right">
+                <img src="assets/images/double.jpg" alt="Inside Colpo Grosso Pizza Bar" class="about-img" loading="lazy" width="600" height="400">
+                <div class="img-accent"></div>
+            </div>
+            <div class="about-text anim-slide-left">
+                <span class="tag">La Nostra Storia</span>
+                <h2 class="section-heading">Crafting the Perfect Slice Since Inception.</h2>
+                <div class="sep"></div>
+                <p>At Colpo Grosso, we believe pizza is more than just food — it's an experience. Born from a love for true Italian flavors and raised with a modern edge, our recipes are a closely guarded secret.</p>
+                <p>We source only the finest ingredients, hand-toss every base, and bake them to perfection in our custom ovens to achieve that signature charred crust and melt-in-your-mouth center.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== MENU (Sample Food) ======== -->
+    <section id="menu" class="menu section">
+        <div class="container text-center anim-fade-up">
+            <span class="tag">Il Menu</span>
+            <h2 class="section-heading">Sample Food Selection.</h2>
+            <div class="sep sep-center"></div>
+        </div>
+        
+        <div class="container menu-grid">
+            <div class="menu-item anim-fade-up">
+                <div class="menu-item-header">
+                    <h3 class="menu-item-title">Margherita Classica</h3>
+                    <span class="menu-item-price">€12</span>
+                </div>
+                <p class="menu-item-desc">San Marzano tomato sauce, fresh mozzarella di bufala, basil, EVOO.</p>
+            </div>
+            <div class="menu-item anim-fade-up anim-d1">
+                <div class="menu-item-header">
+                    <h3 class="menu-item-title">Truffle Dream</h3>
+                    <span class="menu-item-price">€18</span>
+                </div>
+                <p class="menu-item-desc">White base, fior di latte, truffle cream, wild mushrooms, parmesan.</p>
+            </div>
+            <div class="menu-item anim-fade-up">
+                <div class="menu-item-header">
+                    <h3 class="menu-item-title">Spicy Diavola</h3>
+                    <span class="menu-item-price">€15</span>
+                </div>
+                <p class="menu-item-desc">Tomato sauce, mozzarella, spicy salami, nduja, hot honey drizzle.</p>
+            </div>
+            <div class="menu-item anim-fade-up anim-d1">
+                <div class="menu-item-header">
+                    <h3 class="menu-item-title">Prosciutto e Rucola</h3>
+                    <span class="menu-item-price">€17</span>
+                </div>
+                <p class="menu-item-desc">Tomato base, fior di latte, aged prosciutto di Parma, fresh arugula, shaved parmesan.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== GALLERY (Carousel Sections) ======== -->
+    <section id="gallery" class="gallery section bg-dark">
+        <div class="container text-center anim-fade-up">
+            <span class="tag">La Galleria</span>
+            <h2 class="section-heading">A Visual Feast.</h2>
+            <div class="sep sep-center"></div>
+        </div>
+
+        <!-- Carousel Gallery -->
+        <div class="carousel-section anim-fade-up">
+            <h3 class="carousel-title">From the Oven</h3>
+            <div class="carousel" data-carousel>
+                <button class="carousel-arrow carousel-prev" data-prev aria-label="Previous">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <div class="carousel-track" data-track>
+                    <div class="carousel-slide"><img src="assets/images/closeup1.jpg" alt="Signature Pizza" loading="lazy"><span class="slide-caption">Signature Series</span></div>
+                    <div class="carousel-slide"><img src="assets/images/closeup2.jpeg" alt="Wood-fired Crust" loading="lazy"><span class="slide-caption">Wood-fired Crust</span></div>
+                    <div class="carousel-slide"><img src="assets/images/closeup3.jpg" alt="Rich Ingredients" loading="lazy"><span class="slide-caption">Rich Ingredients</span></div>
+                    <div class="carousel-slide"><img src="assets/images/closeup4.avif" alt="Perfect Melt" loading="lazy"><span class="slide-caption">The Perfect Melt</span></div>
+                </div>
+                <button class="carousel-arrow carousel-next" data-next aria-label="Next">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+                <div class="carousel-dots" data-dots></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== REVIEWS ======== -->
+    <section id="reviews" class="reviews section">
+        <div class="container text-center anim-fade-up">
+            <span class="tag">Recensioni</span>
+            <h2 class="section-heading">What Our Guests Say.</h2>
+            <div class="sep sep-center"></div>
+        </div>
+        <div class="container reviews-grid">
+            <article class="review-card anim-fade-up">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Best pizza I've ever had outside of Naples. The crust is absolutely perfect — crispy, charred, and full of flavor. The atmosphere is incredible too!"</p>
+                <div class="review-author">
+                    <strong>Maria K.</strong>
+                    <span>Google Review</span>
+                </div>
+            </article>
+            <article class="review-card anim-fade-up anim-d1">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"A hidden gem! The truffle pizza is to die for. Staff is super friendly and the vibes are unmatched. We order on Wolt every week now."</p>
+                <div class="review-author">
+                    <strong>Nikos P.</strong>
+                    <span>Google Review</span>
+                </div>
+            </article>
+            <article class="review-card anim-fade-up anim-d2">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Finally, a pizza place that understands quality ingredients. Fresh mozzarella, hand-made dough, and real Italian flavors. Highly recommended!"</p>
+                <div class="review-author">
+                    <strong>Elena S.</strong>
+                    <span>TripAdvisor</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ======== LOCATION ======== -->
+    <section id="location" class="location section bg-dark">
+        <div class="container text-center anim-fade-up">
+            <span class="tag">Dove Siamo</span>
+            <h2 class="section-heading">Find Us.</h2>
+            <div class="sep sep-center"></div>
+        </div>
+        <div class="container anim-fade-up" style="margin-top:2rem;">
+            <iframe 
+                src="https://maps.google.com/maps?q=Colpo%20Grosso%20Pizza%20Bar%20%CE%95%CE%B8.%20%CE%91%CE%BD%CF%84%CE%B9%CF%83%CF%84%CE%AC%CF%83%CE%B5%CF%89%CF%82%20121,%20%CE%91%CE%B8%CE%AE%CE%BD%CE%B1%20143%2041&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                width="100%" 
+                height="480" 
+                style="border:0; border-radius: var(--radius); box-shadow: 0 10px 30px rgba(0,0,0,0.06);" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- ======== FOOTER ======== -->
+    <footer class="footer section">
+        <div class="container footer-grid anim-fade-up">
+            <div class="footer-brand">
+                <img src="assets/logo/logo.png" alt="Colpo Grosso Logo" class="footer-logo-img" loading="lazy" width="160" height="65">
+                <p class="footer-tagline">Street Pizza Vibes.</p>
+                <!-- Delivery Buttons in Footer -->
+                <div class="footer-delivery">
+                    <a href="https://www.efood.gr" target="_blank" rel="noopener noreferrer" class="delivery-btn efood-btn" aria-label="Order on efood">
+                        <img src="assets/logo/efood-logo.png" alt="efood Logo">
+                    </a>
+                    <a href="https://www.wolt.com" target="_blank" rel="noopener noreferrer" class="delivery-btn wolt-btn" aria-label="Order on Wolt">
+                        <img src="assets/logo/wolt-logo.jpg" alt="Wolt Logo">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-info">
+                <h4 class="footer-heading">Colpo Grosso</h4>
+                <p class="footer-text">Authentic Italian street pizza.</p>
+                <a href="tel:+302101234567" class="btn btn-outline btn-sm">
+                    Call to Order
+                </a>
+            </div>
+            <div class="footer-social">
+                <h4 class="footer-heading">Follow Us</h4>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/colpo.grosso.pizza.bar?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="https://www.facebook.com/colpo.grosso.pizza.bar/?locale=el_GR" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="https://www.tiktok.com/@colpo.grosso.pizza.bar?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1 0-5.78c.27 0 .54.04.8.1v-3.5a6.37 6.37 0 0 0-.8-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V9.57a8.16 8.16 0 0 0 4.76 1.52v-3.5a4.85 4.85 0 0 1-1-.9z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Colpo Grosso Pizza Bar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
